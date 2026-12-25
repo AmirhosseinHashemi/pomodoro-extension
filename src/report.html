@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <title>گزارش روزانه‌ی پومودورو</title>
+  <style>
+    @font-face {
+      font-family: 'Vazirmatn'; src: url('../fonts/Vazirmatn.woff2') format('woff2');
+      font-weight: 100 900; font-display: swap;
+    }
+    * { font-family: 'Vazirmatn', system-ui, sans-serif; box-sizing: border-box; }
+    body { max-width: 640px; margin: 28px auto; padding: 0 16px; color: #2b2233; background: #fffaf9; }
+    h1 { font-size: 22px; font-weight: 800; margin: 0 0 16px; }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 18px; }
+    #date { font-weight: 700; font-size: 16px; text-align: center; flex: 1; }
+    button { padding: 7px 14px; border: 1px solid #e3d5d2; border-radius: 10px; background: #fff; cursor: pointer; font-size: 14px; }
+    button:hover { box-shadow: 0 2px 8px rgba(0,0,0,.1); }
+    button:disabled { opacity: .4; cursor: default; box-shadow: none; }
+    .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 18px; }
+    .card { background: #fff; border: 1px solid #f0e3e0; border-radius: 12px; padding: 10px 6px; text-align: center; }
+    .card b { display: block; font-size: 20px; font-weight: 800; }
+    .card span { font-size: 11px; color: #8a7f8f; }
+    h2 { font-size: 15px; margin: 20px 0 8px; }
+    .row { display: flex; gap: 10px; align-items: baseline; padding: 9px 12px; margin-bottom: 6px; border-radius: 10px; background: #fff; border-right: 5px solid #d9342b; }
+    .row.break, .row.longBreak { border-right-color: #2e9e4f; background: #f6fcf8; }
+    .time { direction: ltr; unicode-bidi: isolate; white-space: nowrap; font-variant-numeric: tabular-nums; color: #6b6070; font-size: 13px; }
+    .what { flex: 1; font-weight: 600; }
+    .dur { font-size: 12px; color: #8a7f8f; white-space: nowrap; }
+    .muted { color: #8a7f8f; }
+    .task-line { display: flex; justify-content: space-between; padding: 6px 2px; border-bottom: 1px dashed #eadcd9; }
+    .actions { margin-top: 18px; }
+    #msg { color: #2e9e4f; margin-right: 8px; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <h1>گزارش روزانه 🍅</h1>
+  <div class="nav">
+    <button id="prev">روز قبل ›</button>
+    <div id="date"></div>
+    <button id="next">‹ روز بعد</button>
+  </div>
+  <div class="cards" id="cards"></div>
+  <h2>خط زمانی</h2>
+  <div id="timeline"></div>
+  <h2>خلاصه به تفکیک کار</h2>
+  <div id="tasks"></div>
+  <div class="actions"><button id="copy">کپی گزارش</button><span id="msg"></span></div>
+  <script type="module" src="report.js"></script>
+</body>
+</html>

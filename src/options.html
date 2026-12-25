@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <title>تنظیمات پومودورو</title>
+  <style>
+    @font-face {
+      font-family: 'Vazirmatn'; src: url('../fonts/Vazirmatn.woff2') format('woff2');
+      font-weight: 100 900; font-display: swap;
+    }
+    * { font-family: 'Vazirmatn', system-ui, sans-serif; }
+    body { max-width: 380px; margin: 32px auto; padding: 0 16px; color: #2b2233; }
+    h2 { font-weight: 800; }
+    label { display: flex; justify-content: space-between; align-items: center; margin: 12px 0; }
+    input { width: 70px; padding: 6px; border: 1px solid #ddd; border-radius: 8px; text-align: center; }
+    button { padding: 8px 16px; margin-left: 6px; border: 1px solid #ddd; border-radius: 10px; background: #fff; cursor: pointer; }
+    #save { background: #2b2233; color: #fff; border-color: #2b2233; }
+    #msg { color: #2e9e4f; margin-right: 8px; }
+    small { color: #777; display: block; margin-top: 16px; }
+  </style>
+</head>
+<body>
+  <h2>تنظیمات پومودورو</h2>
+  <label>مدت کار (دقیقه) <input id="workMin" type="number" min="1" max="180"></label>
+  <label>مدت استراحت (دقیقه) <input id="breakMin" type="number" min="1" max="180"></label>
+  <label>مدت استراحت بلند (دقیقه) <input id="longBreakMin" type="number" min="1" max="180"></label>
+  <label>استراحت بلند بعد از هر چند دوره <input id="longEvery" type="number" min="1" max="20"></label>
+  <button id="save">ذخیره</button><button id="defaults">بازگشت به پیش‌فرض</button><span id="msg"></span>
+  <small>تغییرات از فاز بعدی اعمال می‌شود و جلسه‌ی در حال اجرا تغییر نمی‌کند.</small>
+  <script type="module" src="options.js"></script>
+</body>
+</html>

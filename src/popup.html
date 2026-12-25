@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <title>پومودورو</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div id="phase" class="phase work">کار</div>
+  <div id="time">۲۵:۰۰</div>
+  <div class="row">
+    <button id="main">شروع</button>
+    <button id="skip" title="رفتن به فاز بعدی">رد کردن</button>
+    <button id="reset" title="بازنشانی">ریست</button>
+  </div>
+  <input id="task" type="text" maxlength="200" placeholder="روی چه کاری کار می‌کنی؟">
+  <div id="today-row">
+    <span id="today">امروز: ۰ 🍅</span>
+    <button id="reset-today" class="link" title="صفر کردن شمارنده‌ی امروز">صفر کردن</button>
+  </div>
+  <a id="report" href="#">گزارش روز</a> · <a id="opts" href="#">تنظیمات</a>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
